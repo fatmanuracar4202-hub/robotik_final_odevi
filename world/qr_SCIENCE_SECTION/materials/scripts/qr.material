@@ -1,0 +1,1 @@
+material QR_SCIENCE_SECTION/Image { technique { pass { texture_unit { texture qr.png } } } }

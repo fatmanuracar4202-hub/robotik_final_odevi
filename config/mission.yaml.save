@@ -1,0 +1,41 @@
+locations:
+  - INFORMATION_DESK
+  - SCIENCE_SECTION
+  - NOVEL_SECTION
+  - CHECKOUT_AREA
+locations:
+  - INFORMATION_DESK
+  - SCIENCE_SECTION
+  - NOVEL_SECTION
+  - CHECKOUT_AREA
+
+INFORMATION_DESK:
+  goal: {x: 0.248, y: -1.934, yaw: 0.0}
+  qr_expected: "LOCATION=INFORMATION_DESK"
+
+SCIENCE_SECTION:
+  goal: {x: 0.160, y: 2.630, yaw: 0.0}
+  qr_expected: "LOCATION=SCIENCE_SECTION"
+
+NOVEL_SECTION:
+  goal: {x: -3.016, y: 4.840, yaw: 0.0}
+  qr_expected: "LOCATION=NOVEL_SECTION"
+
+CHECKOUT_AREA:
+  goal: {x: 1.354, y: -2.854, yaw: 0.0}
+  qr_expected: "LOCATION=CHECKOUT_AREA"
+INFORMATION_DESK:
+  goal: {x: 2.0, y: 1.0, yaw: 0.0}
+  qr_expected: "LOCATION=INFORMATION_DESK"
+
+SCIENCE_SECTION:
+  goal: {x: 4.0, y: -2.0, yaw: 1.57}
+  qr_expected: "LOCATION=SCIENCE_SECTION"
+
+NOVEL_SECTION:
+  goal: {x: -1.0, y: -3.0, yaw: 3.14}
+  qr_expected: "LOCATION=NOVEL_SECTION"
+
+CHECKOUT_AREA:
+  goal: {x: 0.0, y: 2.0, yaw: -1.57}
+  qr_expected: "LOCATION=CHECKOUT_AREA"

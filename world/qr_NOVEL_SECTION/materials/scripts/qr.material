@@ -1,0 +1,1 @@
+material QR_NOVEL_SECTION/Image { technique { pass { texture_unit { texture qr.png } } } }
